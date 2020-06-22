@@ -1,8 +1,8 @@
 # DOM Objects
 
 * -[ ] /src
-       * -[ ] renderer
-              * -[ ] components
-                     * -[ ] Background.tsx
-                            * -[X] \<Background\> 
+     * -[ ] renderer
+          * -[ ] components
+               * -[ ] Background.tsx
+                    * -[X] \<Background\> 
    
