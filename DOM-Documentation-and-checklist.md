@@ -4,5 +4,5 @@
  * -[ ] renderer
   * -[ ] components
    * -[ ] Background.tsx
-    * -[ x ] \<Background\> 
+    * -[X] \<Background\> 
    
