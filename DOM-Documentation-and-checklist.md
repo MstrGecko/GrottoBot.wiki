@@ -1,5 +1,5 @@
 # DOM Objects
-
+#### this is a simplified representation of the CSS tags for each DOM object being used for the GrottoBot UI
 * -[ ] /src
      * -[ ] /main
           * -[ ] [main.ts](https://github.com/MstrGecko/GrottoBot/wiki/main.ts)
