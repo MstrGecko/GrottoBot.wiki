@@ -12,5 +12,5 @@
                          * - [ ] \<CurrentlyConnected\>
                          * - [ ] \<StyledA\>
                * -[ ] Background.tsx
-                    * -[X] \<[Background](https://github.com/MstrGecko/GrottoBot/wiki/Background%5CBackground.div)\> 
+                    * -[X] [\<Background\>](https://github.com/MstrGecko/GrottoBot/wiki/Background%5CBackground.div) 
    
