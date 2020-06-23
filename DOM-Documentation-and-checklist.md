@@ -9,7 +9,7 @@
                     * -[ ] [Chat.tsx](https://github.com/MstrGecko/GrottoBot/wiki/Chat.tsx)
                          * - [ ] \<ChatMessages\>
                          * - [ ] \<ScrollTo\>
-                         * - [ ] \<CurrentlyConnected\>
+                         * - [X] [\<CurrentlyConnected\>](https://github.com/MstrGecko/GrottoBot/wiki/Chat%5CCurrentlyConnected.div)
                          * - [ ] \<StyledA\>
                * -[ ] Background.tsx
                     * -[X] [\<Background\>](https://github.com/MstrGecko/GrottoBot/wiki/Background%5CBackground.div) 
