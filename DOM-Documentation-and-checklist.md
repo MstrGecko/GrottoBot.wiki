@@ -2,7 +2,7 @@
 
 * -[ ] /src
      * -[ ] main
-          * -[ ] main.ts
+          * -[ ] [main.ts](https://github.com/MstrGecko/GrottoBot/wiki/main.ts)
      * -[ ] renderer
           * -[ ] components
                * -[ ] Background.tsx
