@@ -5,6 +5,8 @@
           * -[ ] [main.ts](https://github.com/MstrGecko/GrottoBot/wiki/main.ts)
      * -[ ] /renderer
           * -[ ] /components
+               * -[ ] /components
+                    * -[X] Chat.tsx
                * -[ ] Background.tsx
                     * -[X] \<Background\> 
    
