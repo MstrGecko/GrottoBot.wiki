@@ -6,7 +6,11 @@
      * -[ ] /renderer
           * -[ ] /components
                * -[ ] /components
-                    * -[X] [Chat.tsx](https://github.com/MstrGecko/GrottoBot/wiki/Chat.tsx)
+                    * -[ ] [Chat.tsx](https://github.com/MstrGecko/GrottoBot/wiki/Chat.tsx)
+                         * - [ ] \<ChatMessages\>
+                         * - [ ] \<ScrollTo\>
+                         * - [ ] \<CurrentlyConnected\>
+                         * - [ ] \<StyledA\>
                * -[ ] Background.tsx
                     * -[X] \<Background\> 
    
