@@ -1,4 +1,5 @@
 From /src/renderer/components/chat/Chat.tsx
+
 export const CurrentlyConnected:
 
 styled.div
